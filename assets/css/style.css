@@ -1,0 +1,31 @@
+
+.tab-heading{
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    background: #333;
+    color: #fff;
+
+}
+
+.tab-heading li{
+    padding: 10px;
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+.tab-heading li.active{
+    background-color: orange;
+}
+
+.card-tab .card{
+    display: none;
+}
+
+.card-tab .card.active{
+    display: block;
+}
+
+
+
